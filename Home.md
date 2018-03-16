@@ -1,0 +1,7 @@
+> Öncelikle oyunumuzun bir makalesini sizlerle paylaşayım;
+
+# Zoumice
+
+> Zoumice işte karşınızda! En iyi transformice 2 oyunu olan zoumice yeniliklerle karşınızda, eğer transformice'da peynir toplamaktan sıkıldıydanız sizleri en iyi oyunumuza bekliyoruz. Oyunumuzda ki yeni ünvanları gördünüzmü? Renkli renkli ünvanlara oyunumuza giriş yaparak sahip olabilirsiniz! Üstelik Mustafa Kemal Atatürk ünvan'ı bile var! Oyunumuzda hiç bir transformice oyununda olmayan rekor sistemi de var! Racing oynayanlar için fastracing getirdik! Zoumice Transformice 2 oyunu en iyi transformice oyunudur. Zoumice‘ın kitlesi sadece Türkiye ile sınırlı değil, Polonya, Brezilya, Fransa, İngiltere gibi diğer ülkelerde de oyunumuzun kullanıcıları mevcut. oyununa 100.000 çilek, 100.000 peynir ile başlarsınız, oyunumuzda farenizi kişiselleştirilebilir, ve en güzel farenin kim olduğunu herkese gösterebilirsiniz. Oyunumuza yeni gelen güncellemeler sonrası oyunumuz %100 hatasız bir hale getirilip %100 donma (lag) gitmiştir. Zoumice oyuncuları çok şanslı! Çünkü oylama kararıyla oyuncuların belirlediği ünvanların arasından en fazla oy alan ünvan'ı oyunumuza ekliyoruz! Sizlerin daha iyi bir oyun oynaması için açtığımız Oyunumuz en iyi transformice 2 oyunudur. Oyunumuzda düzenli bir şekilde etkinlikler ve yarışmalar olur. Oyunumuzun ekibi herzaman sizlerin sorunlarını çözmek için sizlerin yanında.
+
+> Oyunumuz satılıktır.
